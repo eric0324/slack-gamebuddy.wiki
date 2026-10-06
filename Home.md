@@ -2,7 +2,8 @@
 
 在 Slack 頻道裡玩文字版狼人殺，由 bot 擔任主持人。
 
-- 📖 [[遊戲規則]]：角色、流程、勝負判定和所有指令
+- 📖 [[遊戲規則]]：角色、流程、勝負判定
+- ⌨️ [[指令]]：所有 slash 指令和按鈕
 - 🛠️ 安裝和執行方式請看 repo 的 [README](https://github.com/eric0324/slack-werewolve#readme)
 
 ## 快速開始

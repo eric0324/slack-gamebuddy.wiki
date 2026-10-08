@@ -1,4 +1,4 @@
-# Slack Boardgames
+# Slack GameBuddy
 
 在 Slack 頻道裡玩桌遊，由 bot 擔任主持人。
 
@@ -10,7 +10,7 @@
 
 ## 開始玩
 
-1. 把 bot 邀請進頻道：`/invite @boardgames`
+1. 把 bot 邀請進頻道：`/invite @gamebuddy`
 2. 選一款遊戲，照該遊戲頁面的說明開房
 
-安裝和部署方式請看 repo 的 [README](https://github.com/eric0324/slack-boardgames#readme)。
+安裝和部署方式請看 repo 的 [README](https://github.com/eric0324/slack-gamebuddy#readme)。

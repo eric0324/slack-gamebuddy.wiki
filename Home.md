@@ -19,6 +19,7 @@
 ## 開始玩
 
 1. 把 bot 邀請進頻道：`/invite @gamebuddy`
-2. 輸入 `/game` 看可以玩的遊戲，照該遊戲頁面的說明開房
+2. 輸入 `/game` 打開遊戲大廳，點想玩的遊戲旁邊的「開房」
+3. 房間公告會附上該遊戲的規則連結，大家按「加入」、房主按「開始遊戲」
 
 安裝和部署方式請看 repo 的 [README](https://github.com/eric0324/slack-gamebuddy#readme)。

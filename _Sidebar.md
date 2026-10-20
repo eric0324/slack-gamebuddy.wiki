@@ -145,3 +145,151 @@
 **🔎 [[詭影神探]]**
 - [[遊戲規則|詭影神探-遊戲規則]]
 - [[指令|詭影神探-指令]]
+
+---
+
+**🌐 English**
+
+**🐺 [[Werewolf]]**
+- [[Rules|Werewolf-Rules]]
+- [[Commands|Werewolf-Commands]]
+
+**🕵️ [[Undercover]]**
+- [[Rules|Undercover-Rules]]
+- [[Commands|Undercover-Commands]]
+
+**📍 [[Spyfall]]**
+- [[Rules|Spyfall-Rules]]
+- [[Commands|Spyfall-Commands]]
+
+**🏰 [[Avalon]]**
+- [[Rules|Avalon-Rules]]
+- [[Commands|Avalon-Commands]]
+
+**🟥 [[Codenames]]**
+- [[Rules|Codenames-Rules]]
+- [[Commands|Codenames-Commands]]
+
+**🎲 [[Liar's Dice]]**
+- [[Rules|Liar's Dice-Rules]]
+- [[Commands|Liar's Dice-Commands]]
+
+**💡 [[Just One]]**
+- [[Rules|Just One-Rules]]
+- [[Commands|Just One-Commands]]
+
+**👑 [[Coup]]**
+- [[Rules|Coup-Rules]]
+- [[Commands|Coup-Commands]]
+
+**🎆 [[Hanabi]]**
+- [[Rules|Hanabi-Rules]]
+- [[Commands|Hanabi-Commands]]
+
+**📡 [[Wavelength]]**
+- [[Rules|Wavelength-Rules]]
+- [[Commands|Wavelength-Commands]]
+
+**🔐 [[Decrypto]]**
+- [[Rules|Decrypto-Rules]]
+- [[Commands|Decrypto-Commands]]
+
+**🧠 [[Wavelength co-op]]**
+- [[Rules|Wavelength co-op-Rules]]
+- [[Commands|Wavelength co-op-Commands]]
+
+**🕴️ [[Insider]]**
+- [[Rules|Insider-Rules]]
+- [[Commands|Insider-Commands]]
+
+**💀 [[Skull]]**
+- [[Rules|Skull-Rules]]
+- [[Commands|Skull-Commands]]
+
+**🐮 [[6 nimmt!]]**
+- [[Rules|6 nimmt!-Rules]]
+- [[Commands|6 nimmt!-Commands]]
+
+**💌 [[Love Letter]]**
+- [[Rules|Love Letter-Rules]]
+- [[Commands|Love Letter-Commands]]
+
+**🪳 [[Cockroach Poker]]**
+- [[Rules|Cockroach Poker-Rules]]
+- [[Commands|Cockroach Poker-Commands]]
+
+**🦎 [[The Chameleon]]**
+- [[Rules|The Chameleon-Rules]]
+- [[Commands|The Chameleon-Commands]]
+
+**🙅 [[No Thanks!]]**
+- [[Rules|No Thanks!-Rules]]
+- [[Commands|No Thanks!-Commands]]
+
+**🤐 [[Taboo]]**
+- [[Rules|Taboo-Rules]]
+- [[Commands|Taboo-Commands]]
+
+**🍣 [[Sushi Go!]]**
+- [[Rules|Sushi Go!-Rules]]
+- [[Commands|Sushi Go!-Commands]]
+
+**😂 [[Meme Battle]]**
+- [[Rules|Meme Battle-Rules]]
+- [[Commands|Meme Battle-Commands]]
+
+**🐑 [[Herd Mentality]]**
+- [[Rules|Herd Mentality-Rules]]
+- [[Commands|Herd Mentality-Commands]]
+
+**💣 [[Exploding Kittens]]**
+- [[Rules|Exploding Kittens-Rules]]
+- [[Commands|Exploding Kittens-Commands]]
+
+**🕺 [[Criminal Dance]]**
+- [[Rules|Criminal Dance-Rules]]
+- [[Commands|Criminal Dance-Commands]]
+
+**💰 [[Wits & Wagers]]**
+- [[Rules|Wits & Wagers-Rules]]
+- [[Commands|Wits & Wagers-Commands]]
+
+**💎 [[Incan Gold]]**
+- [[Rules|Incan Gold-Rules]]
+- [[Commands|Incan Gold-Commands]]
+
+**🎨 [[Dixit]]**
+- [[Rules|Dixit-Rules]]
+- [[Commands|Dixit-Commands]]
+
+**🏛️ [[Citadels]]**
+- [[Rules|Citadels-Rules]]
+- [[Commands|Citadels-Commands]]
+
+**🔗 [[Emoji Telephone]]**
+- [[Rules|Emoji Telephone-Rules]]
+- [[Commands|Emoji Telephone-Commands]]
+
+**🚀 [[The Crew]]**
+- [[Rules|The Crew-Rules]]
+- [[Commands|The Crew-Commands]]
+
+**⛏️ [[Saboteur]]**
+- [[Rules|Saboteur-Rules]]
+- [[Commands|Saboteur-Commands]]
+
+**🏠 [[For Sale]]**
+- [[Rules|For Sale-Rules]]
+- [[Commands|For Sale-Commands]]
+
+**🏘️ [[Machi Koro]]**
+- [[Rules|Machi Koro-Rules]]
+- [[Commands|Machi Koro-Commands]]
+
+**💍 [[Splendor]]**
+- [[Rules|Splendor-Rules]]
+- [[Commands|Splendor-Commands]]
+
+**🔎 [[Deception]]**
+- [[Rules|Deception-Rules]]
+- [[Commands|Deception-Commands]]

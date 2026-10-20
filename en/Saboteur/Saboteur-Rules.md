@@ -31,14 +31,15 @@ At the start of each round, the bot sends you your role by DM (e.g. "⛏️ Sabo
 3 . . . . . . . . . ┏━┛ . .
 4 . . . . . . . . ┏━┛ . . .
 5 . . S━━━━━╋━━━━━┛ . ? . .
-6 . . . . . ┃x. . . . . . .
+6 . . . . . X . . . . . . .
 7 . . . . . . . . . . ? . .
 8 . . . . . . . . . . . . .
 9 . . . . . . . . . . . . .
 ```
 
 - `S` is the start (C5) and `?` is a face-down goal card (K3, K5, K7); one of them is the gold `$`, the other two are stone
-- **A cell with an `x` is a dead end** (`┃x` at F6 above), drawn with its openings; cells without an `x` are tunnels; `.` is empty
+- **An `X` is a dead end** (F6 above): the tunnel stops there and you can't build past it; cells with lines are tunnels; `.` is empty
+- Dead ends in your hand show their shape (e.g. "┃ Dead end"); once on the map they're drawn as just `X`
 - The map is always 13 columns × 9 rows
 
 ## On your turn

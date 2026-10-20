@@ -57,4 +57,10 @@
 - 合作遊戲 (一字千金、花火、心電感應 (合作)、星際探險隊) 只記場數和最高分，不算勝負；星際探險隊的分數是通過的關卡編號
 - 有 bot 參加的局、房主取消的局不記錄
 
+## 社群
+
+- 💬 [GitHub Discussions](https://github.com/eric0324/slack-gamebuddy/discussions)：許願新遊戲、規則問答、投票、對局分享，也可以在這裡問「這是不是 bug」
+- 🐛 確定是 bug 或想提改進，直接 [開 issue](https://github.com/eric0324/slack-gamebuddy/issues/new/choose)，照表單填就好
+- 遊戲大廳 (`/game`) 最下方也有「💬 社群討論」連結
+
 安裝和部署方式請看 repo 的 [README](https://github.com/eric0324/slack-gamebuddy#readme)。

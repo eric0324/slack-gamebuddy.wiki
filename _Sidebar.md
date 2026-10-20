@@ -1,5 +1,7 @@
 **[[首頁|Home]]**
 
+**💬 [社群討論](https://github.com/eric0324/slack-gamebuddy/discussions)**
+
 **🐺 [[狼人殺]]**
 - [[遊戲規則|狼人殺-遊戲規則]]
 - [[指令|狼人殺-指令]]

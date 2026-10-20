@@ -57,6 +57,12 @@
 - 合作遊戲 (一字千金、花火、心電感應 (合作)、星際探險隊) 只記場數和最高分，不算勝負；星際探險隊的分數是通過的關卡編號
 - 有 bot 參加的局、房主取消的局不記錄
 
+## 語言 / Language
+
+- 每個頻道可以用 `/game lang en` 切換成英文，`/game lang zh-TW` 切回繁體中文，`/game lang` 查看目前的語言；從下一次開房開始套用
+- 目前大廳、房間公告、共用訊息和戰績已經有英文，各遊戲陸續翻譯中；還沒翻譯的遊戲在英文頻道會標示「(中文)」，照樣可以玩
+- Each channel can switch to English with `/game lang en`. The lobby, room messages and stats are in English; games are being translated one by one, and untranslated ones are marked "(中文)" but still playable.
+
 ## 社群
 
 - 💬 [GitHub Discussions](https://github.com/eric0324/slack-gamebuddy/discussions)：許願新遊戲、規則問答、投票、對局分享，也可以在這裡問「這是不是 bug」

@@ -1,6 +1,6 @@
-**[[首頁 / Home|Home]]**
+**[[Home]]**
 
-- 🀄 [[繁體中文]]
 - 🔤 [[English]]
+- 🀄 [[繁體中文]]
 
-**💬 [社群 / Community](https://github.com/eric0324/slack-gamebuddy/discussions)**
+**💬 [Community](https://github.com/eric0324/slack-gamebuddy/discussions)**

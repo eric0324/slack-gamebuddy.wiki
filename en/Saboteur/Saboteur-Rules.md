@@ -11,7 +11,7 @@ Roles are dealt again every round. Role cards are prepared based on the player c
 | 💣 Saboteurs | 1 | 1 | 2 | 2 | 3 | 3 | 3 | 4 |
 | ⛏️ Gold-Diggers | 3 | 4 | 4 | 5 | 5 | 6 | 7 | 7 |
 
-Only you know your role; Saboteurs don't know who their partners are. Roles are revealed at the end of the round.
+At the start of each round, the bot sends you your role by DM (e.g. "⛏️ Saboteur, round 2/3: you are a ⛏️ Gold-Digger"); you can also press "🎒 My hand" at any time. Only you know your role; Saboteurs don't know who their partners are. Roles are revealed at the end of the round.
 
 ## Cards
 

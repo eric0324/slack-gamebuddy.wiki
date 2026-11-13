@@ -42,6 +42,9 @@ Play board games in your Slack channels, with the bot as the host.
 | 🏘️ [[Machi Koro]] | `/game machikoro` | 2-5 | Roll the dice, collect from your establishments, expand your town and be the first to build all 6 landmarks |
 | 💍 [[Splendor]] | `/game splendor` | 2-4 | Collect gems, buy development cards for bonuses, attract nobles and race to 15 points |
 | 🔎 [[Deception]] | `/game deception` | 4-12 | The Forensic Scientist knows the answer but can only hint with bullets; find which Means and Clue the Murderer used while the Murderer and Accomplice mislead you |
+| 💞 [[Same Word]] | `/game sameword` | 3-10 | Co-op word association: everyone writes a word in secret, reveal together, and keep associating from last round's words until all of you write the same one |
+| 🎯 [[In Sync]] | `/game sync` | 2-8 | Co-op: 10 multiple-choice questions from 13 themes; pick the answer most like you and see how often everyone picks the same |
+| 🧮 [[Math Duel]] | `/game math` | 2-8 | Race to do mental math: compare fractions or arithmetic from Easy to Hell (calculus); earliest correct answers score a bonus |
 
 ## Getting started
 
@@ -54,7 +57,7 @@ Play board games in your Slack channels, with the bot as the host.
 
 - `/game stats`: your stats for every game in this channel (`/game stats @someone` to look up others)
 - `/game rank`: this channel's top 10 by wins; `/game rank <code>` for one game (e.g. `/game rank skull`)
-- Co-op games (Just One, Hanabi, Wavelength co-op, The Crew) only record games played and best score; The Crew's score is the mission number reached
+- Co-op games (Just One, Hanabi, Wavelength co-op, The Crew, Same Word, In Sync) only record games played and best score; The Crew's score is the mission number reached, Same Word's is 11 minus the round you met in, In Sync's is how many questions everyone picked the same
 - Games with bots and games cancelled by the host are not recorded
 
 ## Language

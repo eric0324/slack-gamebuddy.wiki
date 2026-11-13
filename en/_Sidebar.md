@@ -28,6 +28,7 @@
 - 💰 [[Wits & Wagers]]
 - 🎨 [[Dixit]]
 - 🔗 [[Emoji Telephone]]
+- 🧮 [[Math Duel]]
 
 **⚔️ Team vs Team**
 - 🟥 [[Codenames]]
@@ -40,6 +41,8 @@
 - 🎆 [[Hanabi]]
 - 🧠 [[Wavelength co-op]]
 - 🚀 [[The Crew]]
+- 💞 [[Same Word]]
+- 🎯 [[In Sync]]
 
 **🧩 Strategy**
 - 🐮 [[6 nimmt!]]

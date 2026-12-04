@@ -54,4 +54,3 @@
 - 🏠 [[For Sale]]
 - 🏘️ [[Machi Koro]]
 - 💍 [[Splendor]]
-- 🔵 [[Color Duel]]

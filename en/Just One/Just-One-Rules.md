@@ -15,11 +15,11 @@ For every command and button, see [[Just One commands|Just-One-Commands]].
 ## Each round
 
 1. **Answer by DM**: everyone except the guesser gets this round's word
-2. **Give clues** (90 seconds): give one clue with `/game justone clue <word>`
+2. **Give clues** (90 seconds): press "✏️ Give a clue" under the round announcement and type one clue in the window (or use `/game justone clue <word>`)
    - It must be a single word (no spaces); you can send a new one before time runs out to replace it
-   - Nobody else sees what you type in a slash command; the channel only shows how many clues are in
+   - Nobody else sees what you type in the window or a slash command; the channel only shows how many clues are in
 3. **Remove duplicates**: clues that are the same after trimming spaces and ignoring case are **all removed**, and so is any clue that matches the answer
-4. **Guess** (90 seconds): the remaining clues are posted in the channel, and the guesser makes one guess with `/game justone guess <word>` or presses "Skip"
+4. **Guess** (90 seconds): the remaining clues are posted in the channel, and the guesser presses "💬 Guess" and types one guess in the window (or uses `/game justone guess <word>`), or presses "Skip"
    - Matching ignores leading/trailing spaces and case
    - Running out of time counts as a skip
 

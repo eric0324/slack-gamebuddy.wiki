@@ -4,7 +4,7 @@ A co-op word-guessing game. Each round one player guesses, and everyone else see
 
 - **Flow**: answer sent by DM → everyone else gives a clue → duplicates removed → the guesser guesses or skips
 - **Scoring**: a correct guess scores 1 point; skipping discards the card; a wrong guess discards the card plus one more
-- **Commands**: `/game justone new` to open a room, `/game justone clue <word>` to give a clue, `/game justone guess <word>` to guess
+- **Commands**: `/game justone new` to open a room; give clues and guess with the "✏️ Give a clue" and "💬 Guess" buttons in the channel (or the `clue` / `guess` commands)
 
 ## Pages
 

@@ -1,6 +1,6 @@
 # Slack GameBuddy
 
-Play board games in your Slack channels, with the bot as the host — 39 games so far.
+Play board games in your Slack channels, with the bot as the host — 40 games so far.
 
 ## Choose a language
 

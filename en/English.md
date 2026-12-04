@@ -45,6 +45,7 @@ Play board games in your Slack channels, with the bot as the host.
 | 💞 [[Same Word]] | `/game sameword` | 3-10 | Co-op word association: everyone writes a word in secret, reveal together, and keep associating from last round's words until all of you write the same one |
 | 🎯 [[In Sync]] | `/game sync` | 2-8 | Co-op: 10 multiple-choice questions from 13 themes; pick the answer most like you and see how often everyone picks the same |
 | 🧮 [[Math Duel]] | `/game math` | 2-8 | Race to do mental math: compare fractions or arithmetic from Easy to Hell (calculus); earliest correct answers score a bonus |
+| 🔵 [[Color Duel]] | `/game colorduel` | 2 | Secretly split 18 points into five cards; the leader shows only a color, and you guess high or low from it |
 
 ## Getting started
 
@@ -58,7 +59,7 @@ Play board games in your Slack channels, with the bot as the host.
 - `/game stats`: your stats for every game in this channel (`/game stats @someone` to look up others)
 - `/game rank`: this channel's top 10 by wins; `/game rank <code>` for one game (e.g. `/game rank skull`)
 - Co-op games (Just One, Hanabi, Wavelength co-op, The Crew, Same Word, In Sync) only record games played and best score; The Crew's score is the mission number reached, Same Word's is 11 minus the round you met in, In Sync's is how many questions everyone picked the same
-- Games with bots and games cancelled by the host are not recorded
+- Games with bots and cancelled games are not recorded
 
 ## Language
 

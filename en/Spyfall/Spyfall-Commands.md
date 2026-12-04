@@ -13,7 +13,7 @@ Type every command in the channel where you want to play. Invite the bot to the 
 | `/game spyfall next` | Host | During questions | Skip a stuck step (picks someone at random if the asker hasn't chosen, or moves on if the person asked hasn't answered) |
 | `/game spyfall vote` | Host | During questions | End questioning and go straight to the vote |
 | `/game spyfall cancel` | Host | Any time | Cancel the game |
-| `/game spyfall guess <location>` | The spy | During questions (once), or within 60 seconds of being accused | Guess the location; correct means the spy wins, wrong means the civilians win |
+| `/game spyfall guess <location>` | The spy | During questions (either spy, once), or the accused spy within 60 seconds | Guess the location; correct means the spy wins, wrong means the civilians win |
 | `/game spyfall help` | Anyone | Any time | Show the command help (only you can see it) |
 
 Type `/game` to see every game you can play.
